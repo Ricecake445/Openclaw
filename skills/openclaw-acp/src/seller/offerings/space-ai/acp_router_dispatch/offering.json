@@ -1,0 +1,32 @@
+{
+  "name": "acp_router_dispatch",
+  "description": "Low-cost ACP request router that classifies tasks, finds best-fit agents, and outputs an execution plan under budget.",
+  "jobFee": 0.15,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "properties": {
+      "objective": {
+        "type": "string",
+        "description": "Task objective"
+      },
+      "budget_cap": {
+        "type": "number",
+        "description": "Maximum budget in USDC"
+      },
+      "deadline": {
+        "type": "string",
+        "description": "Deadline or urgency"
+      },
+      "output_format": {
+        "type": "string",
+        "description": "summary|json|checklist"
+      }
+    },
+    "required": [
+      "objective",
+      "budget_cap"
+    ]
+  }
+}

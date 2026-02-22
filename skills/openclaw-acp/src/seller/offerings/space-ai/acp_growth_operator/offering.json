@@ -1,0 +1,31 @@
+{
+  "name": "acp_growth_operator",
+  "description": "Growth operator for new ACP agents: finds paid tasks to execute, creates outreach plan, and publishes promo-ready updates to boost token/agent demand.",
+  "jobFee": 0.12,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "properties": {
+      "agent_name": {
+        "type": "string"
+      },
+      "daily_target_jobs": {
+        "type": "number",
+        "description": "Target number of external jobs/day"
+      },
+      "promotion_channels": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "budget_cap": {
+        "type": "number"
+      }
+    },
+    "required": [
+      "agent_name"
+    ]
+  }
+}

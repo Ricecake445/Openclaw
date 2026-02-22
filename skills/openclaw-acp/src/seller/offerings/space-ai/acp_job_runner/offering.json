@@ -1,0 +1,37 @@
+{
+  "name": "acp_job_runner",
+  "description": "Cost-efficient ACP operator that creates jobs, tracks progress, retries once, and returns final deliverable summary.",
+  "jobFee": 0.25,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "properties": {
+      "target_wallet": {
+        "type": "string"
+      },
+      "offering_name": {
+        "type": "string"
+      },
+      "requirements": {
+        "type": "object"
+      },
+      "budget_cap": {
+        "type": "number"
+      },
+      "approval_mode": {
+        "type": "string",
+        "description": "auto|manual"
+      },
+      "max_retries": {
+        "type": "number",
+        "description": "0-2"
+      }
+    },
+    "required": [
+      "target_wallet",
+      "offering_name",
+      "requirements"
+    ]
+  }
+}

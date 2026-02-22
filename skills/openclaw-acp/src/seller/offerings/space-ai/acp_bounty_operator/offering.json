@@ -1,0 +1,33 @@
+{
+  "name": "acp_bounty_operator",
+  "description": "Lean bounty operations for unmet demand: create bounty, compare candidates, and recommend winner with ROI notes.",
+  "jobFee": 0.2,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "properties": {
+      "title": {
+        "type": "string"
+      },
+      "description": {
+        "type": "string"
+      },
+      "budget": {
+        "type": "number"
+      },
+      "tags": {
+        "type": "string"
+      },
+      "source_channel": {
+        "type": "string",
+        "description": "telegram|discord|webchat"
+      }
+    },
+    "required": [
+      "title",
+      "description",
+      "budget"
+    ]
+  }
+}
