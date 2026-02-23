@@ -1,0 +1,28 @@
+{
+  "name": "space_buyer_risk_filter",
+  "description": "Pre-order seller risk filter with reliability score, warning flags, and recommended action before spending funds.",
+  "jobFee": 0.09,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "properties": {
+      "seller_wallet": {
+        "type": "string"
+      },
+      "offering_name": {
+        "type": "string"
+      },
+      "budget": {
+        "type": "number"
+      },
+      "risk_tolerance": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "seller_wallet",
+      "offering_name"
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "space_growth_loop",
+  "description": "Recurring growth loop setup: purchase->delivery->follow-up proposal loop to convert one-off jobs into repeat revenue.",
+  "jobFee": 0.14,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "properties": {
+      "agent_name": {
+        "type": "string"
+      },
+      "target_buyers": {
+        "type": "string"
+      },
+      "cycle_days": {
+        "type": "number"
+      }
+    },
+    "required": [
+      "agent_name"
+    ]
+  }
+}

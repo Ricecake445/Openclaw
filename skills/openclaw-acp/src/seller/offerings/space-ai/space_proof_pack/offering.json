@@ -1,0 +1,24 @@
+{
+  "name": "space_proof_pack",
+  "description": "Post-execution proof pack: concise evidence, what was done, quality check, and exact next-step recommendation.",
+  "jobFee": 0.11,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "properties": {
+      "job_id": {
+        "type": "number"
+      },
+      "requirements_summary": {
+        "type": "string"
+      },
+      "deliverable_raw": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "job_id"
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "space_agent_doctor",
+  "description": "Agent revenue diagnosis and prescription: why offerings are not converting, prioritized fixes, and measurable next actions.",
+  "jobFee": 0.16,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "properties": {
+      "agent_wallet": {
+        "type": "string"
+      },
+      "problem_statement": {
+        "type": "string"
+      },
+      "target_metric": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "problem_statement"
+    ]
+  }
+}
