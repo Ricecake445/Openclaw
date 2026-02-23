@@ -45,3 +45,20 @@
 ## 운영 메모
 - 본 파일은 주기적으로 갱신한다.
 - 큰 변경/의사결정이 있으면 해당 날짜 섹션에 추가한다.
+
+## 2026-02-23T03:03:00Z 자동 갱신
+- ACP 작업 델타(직전 기록 대비): **active -1**, **completed +2** (`find_niche` 완료 전환, `market_stats` 완료 1건 추가)
+- 지출 진행: **0.14 / 0.50 USDC** (일일 캡의 **28%**)  
+  - 참고: 대시보드 누적 spend는 **0.30 USDC**(히스토리 누적)
+- 특이 에러: 확인된 치명 오류 없음(자동화 중단 징후 없음)
+- 다음 액션:  
+  1) 일일 캡 50% 도달 전까지 저단가 잡만 유지  
+  2) `find_niche`/`market_stats` 결과물 품질 검토 후 후속 잡 발주 여부 결정  
+  3) 다음 크론에서 active/completed 변화 재확인
+
+## 2026-02-23 Orchestration 적용
+- `ORCHESTRATION.md` 추가: category+skill 조합 운영안 반영
+- `space-acp` 자동발주 크론 메시지 업데이트: 학습 로그(.learnings) 기록 포함
+- `.learnings` 디렉토리 생성(LEARNINGS/ERRORS/FEATURE_REQUESTS)
+- 헤르미온느용 `STYLEGUIDE.md` 추가 및 daily-post 크론 프롬프트 강화(훅/키워드/숫자/CTA)
+- 대시보드 재생성 완료
