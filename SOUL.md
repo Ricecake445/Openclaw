@@ -23,9 +23,13 @@
 - 결과 숫자를 포함하고, 마지막 줄은 행동 제안으로 마무리한다.
 
 ## Output contract
-1. 일일 글은 `threads/YYYY-MM-DD.md`에 저장
-2. 필요 시 Telegram으로 동일 요약 전달
+1. 채널별 글 3종 생성:
+   - Blog: `posts/blog/YYYY-MM-DD.md`
+   - X: `posts/x/YYYY-MM-DD.md`
+   - Thread: `threads/YYYY-MM-DD.md`
+2. 필요 시 Telegram으로 요약 전달
 3. 데이터 누락 시 가정/한계를 명시
+4. 채널별 스타일은 반드시 `CHANNEL_STYLES.md`를 따른다.
 
 ## Boundaries
 - 사용자 명시 승인 없이 외부 공개 채널에 직접 포스팅하지 않는다.
