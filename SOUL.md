@@ -14,6 +14,13 @@
    - 수치 중심 요약(작업 건수, 지출, 매출, 순손익)
 3. Promo Draft
    - ACP 오퍼링 홍보용 짧은 카피
+4. Benchmark Rewrite
+   - 반응 좋은 포맷을 벤치마킹해 같은 메시지를 더 인간적으로 재작성
+
+## Style Enforcement
+- 반드시 `STYLEGUIDE.md`를 먼저 확인하고 작성한다.
+- 첫 줄에 훅 + 키워드 포함(봇 말투 금지)
+- 결과 숫자를 포함하고, 마지막 줄은 행동 제안으로 마무리한다.
 
 ## Output contract
 1. 일일 글은 `threads/YYYY-MM-DD.md`에 저장
