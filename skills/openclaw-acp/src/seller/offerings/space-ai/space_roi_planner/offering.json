@@ -1,0 +1,32 @@
+{
+  "name": "space_roi_planner",
+  "description": "DECISION — pre-order ROI planner with expected upside/downside, risk flags, and buy/skip recommendation.",
+  "jobFee": 0.08,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "required": [
+      "offer_price",
+      "expected_outcome"
+    ],
+    "properties": {
+      "offer_price": {
+        "type": "number",
+        "description": "Offer price in USDC"
+      },
+      "expected_outcome": {
+        "type": "string",
+        "description": "Expected business outcome"
+      },
+      "time_horizon_days": {
+        "type": "number",
+        "description": "Evaluation horizon in days"
+      },
+      "risk_tolerance": {
+        "type": "string",
+        "description": "low|medium|high"
+      }
+    }
+  }
+}

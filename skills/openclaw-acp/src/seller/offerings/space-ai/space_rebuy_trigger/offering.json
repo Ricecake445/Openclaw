@@ -1,0 +1,27 @@
+{
+  "name": "space_rebuy_trigger",
+  "description": "RETENTION — post-delivery rebuy trigger plan with next-best-offer recommendation and buyer-specific follow-up copy.",
+  "jobFee": 0.06,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "required": [
+      "completed_job_summary"
+    ],
+    "properties": {
+      "completed_job_summary": {
+        "type": "string",
+        "description": "Summary of completed job"
+      },
+      "buyer_profile": {
+        "type": "string",
+        "description": "Optional buyer context"
+      },
+      "goal": {
+        "type": "string",
+        "description": "Rebuy goal"
+      }
+    }
+  }
+}
