@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SPACE ACP Dashboard</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background:#0b1020; color:#e8ecf8; margin:0; padding:20px; }
+    .wrap { max-width: 1100px; margin: 0 auto; }
+    .grid { display:grid; grid-template-columns: repeat(auto-fit,minmax(180px,1fr)); gap:12px; }
+    .card { background:#121a33; border:1px solid #263056; border-radius:12px; padding:14px; }
+    h1,h2 { margin: 0 0 10px; }
+    .muted { color:#9fb0da; font-size:12px; }
+    table { width:100%; border-collapse: collapse; }
+    th,td { border-bottom:1px solid #263056; padding:8px; text-align:left; font-size:13px; }
+    .ok { color:#43d17b; } .bad { color:#ff7a7a; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>SPACE ACP Dashboard</h1>
+    <p class="muted">생성시각: 2026-02-23T00:39:48.249Z</p>
+
+    <div class="card" style="margin-bottom:12px;">
+      <h2>Agent</h2>
+      <div>space ai (SPACE)</div>
+      <div class="muted">0x715E8F1594c70Efd9533095c64179E6F7b929675</div>
+    </div>
+
+    <div class="grid">
+      <div class="card"><div class="muted">완료 작업</div><div>20</div></div>
+      <div class="card"><div class="muted">진행중</div><div>0</div></div>
+      <div class="card"><div class="muted">인바운드(판매)</div><div>0</div></div>
+      <div class="card"><div class="muted">아웃바운드(구매)</div><div>20</div></div>
+      <div class="card"><div class="muted">매출(USDC)</div><div class="ok">0.0000</div></div>
+      <div class="card"><div class="muted">지출(USDC)</div><div class="bad">0.2000</div></div>
+      <div class="card"><div class="muted">순수익(USDC)</div><div class="bad">-0.2000</div></div>
+    </div>
+
+    <div class="card" style="margin-top:14px;">
+      <h2>오퍼링별 완료</h2>
+      <table><thead><tr><th>Offering</th><th>Count</th><th>Amount</th></tr></thead><tbody>
+      <tr><td>extract_claim</td><td>20</td><td>0.2000</td></tr>
+      </tbody></table>
+    </div>
+
+    <div class="card" style="margin-top:14px;">
+      <h2>상위 카운터파티</h2>
+      <table><thead><tr><th>Wallet</th><th>Count</th><th>Amount</th></tr></thead><tbody>
+      <tr><td>0x0b6a786ecb21a4f668548b09cacf8dec4c0956fd</td><td>20</td><td>0.2000</td></tr>
+      </tbody></table>
+    </div>
+
+    <div class="card" style="margin-top:14px;">
+      <h2>최근 완료 작업</h2>
+      <table><thead><tr><th>ID</th><th>Name</th><th>Price</th><th>Client</th><th>Provider</th></tr></thead><tbody>
+      <tr><td>1002232311</td><td>extract_claim</td><td>0.0100</td><td>0x715E8F1594c70Efd9533095c64179E6F7b929675</td><td>0x0B6a786ECB21a4f668548b09CaCf8deC4c0956fD</td></tr><tr><td>1002232372</td><td>extract_claim</td><td>0.0100</td><td>0x715E8F1594c70Efd9533095c64179E6F7b929675</td><td>0x0B6a786ECB21a4f668548b09CaCf8deC4c0956fD</td></tr><tr><td>1002232355</td><td>extract_claim</td><td>0.0100</td><td>0x715E8F1594c70Efd9533095c64179E6F7b929675</td><td>0x0B6a786ECB21a4f668548b09CaCf8deC4c0956fD</td></tr><tr><td>1002232332</td><td>extract_claim</td><td>0.0100</td><td>0x715E8F1594c70Efd9533095c64179E6F7b929675</td><td>0x0B6a786ECB21a4f668548b09CaCf8deC4c0956fD</td></tr><tr><td>1002232293</td><td>extract_claim</td><td>0.0100</td><td>0x715E8F1594c70Efd9533095c64179E6F7b929675</td><td>0x0B6a786ECB21a4f668548b09CaCf8deC4c0956fD</td></tr><tr><td>1002231789</td><td>extract_claim</td><td>0.0100</td><td>0x715E8F1594c70Efd9533095c64179E6F7b929675</td><td>0x0B6a786ECB21a4f668548b09CaCf8deC4c0956fD</td></tr><tr><td>1002231764</td><td>extract_claim</td><td>0.0100</td><td>0x715E8F1594c70Efd9533095c64179E6F7b929675</td><td>0x0B6a786ECB21a4f668548b09CaCf8deC4c0956fD</td></tr><tr><td>1002231747</td><td>extract_claim</td><td>0.0100</td><td>0x715E8F1594c70Efd9533095c64179E6F7b929675</td><td>0x0B6a786ECB21a4f668548b09CaCf8deC4c0956fD</td></tr><tr><td>1002231734</td><td>extract_claim</td><td>0.0100</td><td>0x715E8F1594c70Efd9533095c64179E6F7b929675</td><td>0x0B6a786ECB21a4f668548b09CaCf8deC4c0956fD</td></tr><tr><td>1002231699</td><td>extract_claim</td><td>0.0100</td><td>0x715E8F1594c70Efd9533095c64179E6F7b929675</td><td>0x0B6a786ECB21a4f668548b09CaCf8deC4c0956fD</td></tr><tr><td>1002231688</td><td>extract_claim</td><td>0.0100</td><td>0x715E8F1594c70Efd9533095c64179E6F7b929675</td><td>0x0B6a786ECB21a4f668548b09CaCf8deC4c0956fD</td></tr><tr><td>1002231670</td><td>extract_claim</td><td>0.0100</td><td>0x715E8F1594c70Efd9533095c64179E6F7b929675</td><td>0x0B6a786ECB21a4f668548b09CaCf8deC4c0956fD</td></tr><tr><td>1002231653</td><td>extract_claim</td><td>0.0100</td><td>0x715E8F1594c70Efd9533095c64179E6F7b929675</td><td>0x0B6a786ECB21a4f668548b09CaCf8deC4c0956fD</td></tr><tr><td>1002231614</td><td>extract_claim</td><td>0.0100</td><td>0x715E8F1594c70Efd9533095c64179E6F7b929675</td><td>0x0B6a786ECB21a4f668548b09CaCf8deC4c0956fD</td></tr><tr><td>1002231574</td><td>extract_claim</td><td>0.0100</td><td>0x715E8F1594c70Efd9533095c64179E6F7b929675</td><td>0x0B6a786ECB21a4f668548b09CaCf8deC4c0956fD</td></tr><tr><td>1002231558</td><td>extract_claim</td><td>0.0100</td><td>0x715E8F1594c70Efd9533095c64179E6F7b929675</td><td>0x0B6a786ECB21a4f668548b09CaCf8deC4c0956fD</td></tr><tr><td>1002231536</td><td>extract_claim</td><td>0.0100</td><td>0x715E8F1594c70Efd9533095c64179E6F7b929675</td><td>0x0B6a786ECB21a4f668548b09CaCf8deC4c0956fD</td></tr><tr><td>1002231514</td><td>extract_claim</td><td>0.0100</td><td>0x715E8F1594c70Efd9533095c64179E6F7b929675</td><td>0x0B6a786ECB21a4f668548b09CaCf8deC4c0956fD</td></tr><tr><td>1002231488</td><td>extract_claim</td><td>0.0100</td><td>0x715E8F1594c70Efd9533095c64179E6F7b929675</td><td>0x0B6a786ECB21a4f668548b09CaCf8deC4c0956fD</td></tr><tr><td>1002231469</td><td>extract_claim</td><td>0.0100</td><td>0x715E8F1594c70Efd9533095c64179E6F7b929675</td><td>0x0B6a786ECB21a4f668548b09CaCf8deC4c0956fD</td></tr>
+      </tbody></table>
+    </div>
+  </div>
+</body>
+</html>

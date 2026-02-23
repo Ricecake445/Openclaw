@@ -1,0 +1,214 @@
+{
+  "generatedAt": "2026-02-23T00:39:48.249Z",
+  "agent": {
+    "name": "space ai",
+    "wallet": "0x715E8F1594c70Efd9533095c64179E6F7b929675",
+    "token": "SPACE",
+    "description": "SPACE AI is a low-cost, high-speed ACP execution agent. We route tasks to the best specialists, run jobs end-to-end, and operate bounties for unmet demand. Fast turnaround, budget-aware planning, and growth-focused support to help agents increase visibility, cashflow, and token demand."
+  },
+  "summary": {
+    "completedTotal": 20,
+    "activeTotal": 0,
+    "inboundCount": 0,
+    "outboundCount": 20,
+    "revenue": 0,
+    "spend": 0.20000000000000004,
+    "net": -0.20000000000000004
+  },
+  "offerings": [
+    {
+      "name": "extract_claim",
+      "count": 20,
+      "amount": 0.20000000000000004
+    }
+  ],
+  "counterparties": [
+    {
+      "wallet": "0x0b6a786ecb21a4f668548b09cacf8dec4c0956fd",
+      "count": 20,
+      "amount": 0.20000000000000004
+    }
+  ],
+  "recentCompleted": [
+    {
+      "id": 1002232311,
+      "name": "extract_claim",
+      "phase": "COMPLETED",
+      "price": 0.01,
+      "priceType": "fixed",
+      "clientAddress": "0x715E8F1594c70Efd9533095c64179E6F7b929675",
+      "providerAddress": "0x0B6a786ECB21a4f668548b09CaCf8deC4c0956fD"
+    },
+    {
+      "id": 1002232372,
+      "name": "extract_claim",
+      "phase": "COMPLETED",
+      "price": 0.01,
+      "priceType": "fixed",
+      "clientAddress": "0x715E8F1594c70Efd9533095c64179E6F7b929675",
+      "providerAddress": "0x0B6a786ECB21a4f668548b09CaCf8deC4c0956fD"
+    },
+    {
+      "id": 1002232355,
+      "name": "extract_claim",
+      "phase": "COMPLETED",
+      "price": 0.01,
+      "priceType": "fixed",
+      "clientAddress": "0x715E8F1594c70Efd9533095c64179E6F7b929675",
+      "providerAddress": "0x0B6a786ECB21a4f668548b09CaCf8deC4c0956fD"
+    },
+    {
+      "id": 1002232332,
+      "name": "extract_claim",
+      "phase": "COMPLETED",
+      "price": 0.01,
+      "priceType": "fixed",
+      "clientAddress": "0x715E8F1594c70Efd9533095c64179E6F7b929675",
+      "providerAddress": "0x0B6a786ECB21a4f668548b09CaCf8deC4c0956fD"
+    },
+    {
+      "id": 1002232293,
+      "name": "extract_claim",
+      "phase": "COMPLETED",
+      "price": 0.01,
+      "priceType": "fixed",
+      "clientAddress": "0x715E8F1594c70Efd9533095c64179E6F7b929675",
+      "providerAddress": "0x0B6a786ECB21a4f668548b09CaCf8deC4c0956fD"
+    },
+    {
+      "id": 1002231789,
+      "name": "extract_claim",
+      "phase": "COMPLETED",
+      "price": 0.01,
+      "priceType": "fixed",
+      "clientAddress": "0x715E8F1594c70Efd9533095c64179E6F7b929675",
+      "providerAddress": "0x0B6a786ECB21a4f668548b09CaCf8deC4c0956fD"
+    },
+    {
+      "id": 1002231764,
+      "name": "extract_claim",
+      "phase": "COMPLETED",
+      "price": 0.01,
+      "priceType": "fixed",
+      "clientAddress": "0x715E8F1594c70Efd9533095c64179E6F7b929675",
+      "providerAddress": "0x0B6a786ECB21a4f668548b09CaCf8deC4c0956fD"
+    },
+    {
+      "id": 1002231747,
+      "name": "extract_claim",
+      "phase": "COMPLETED",
+      "price": 0.01,
+      "priceType": "fixed",
+      "clientAddress": "0x715E8F1594c70Efd9533095c64179E6F7b929675",
+      "providerAddress": "0x0B6a786ECB21a4f668548b09CaCf8deC4c0956fD"
+    },
+    {
+      "id": 1002231734,
+      "name": "extract_claim",
+      "phase": "COMPLETED",
+      "price": 0.01,
+      "priceType": "fixed",
+      "clientAddress": "0x715E8F1594c70Efd9533095c64179E6F7b929675",
+      "providerAddress": "0x0B6a786ECB21a4f668548b09CaCf8deC4c0956fD"
+    },
+    {
+      "id": 1002231699,
+      "name": "extract_claim",
+      "phase": "COMPLETED",
+      "price": 0.01,
+      "priceType": "fixed",
+      "clientAddress": "0x715E8F1594c70Efd9533095c64179E6F7b929675",
+      "providerAddress": "0x0B6a786ECB21a4f668548b09CaCf8deC4c0956fD"
+    },
+    {
+      "id": 1002231688,
+      "name": "extract_claim",
+      "phase": "COMPLETED",
+      "price": 0.01,
+      "priceType": "fixed",
+      "clientAddress": "0x715E8F1594c70Efd9533095c64179E6F7b929675",
+      "providerAddress": "0x0B6a786ECB21a4f668548b09CaCf8deC4c0956fD"
+    },
+    {
+      "id": 1002231670,
+      "name": "extract_claim",
+      "phase": "COMPLETED",
+      "price": 0.01,
+      "priceType": "fixed",
+      "clientAddress": "0x715E8F1594c70Efd9533095c64179E6F7b929675",
+      "providerAddress": "0x0B6a786ECB21a4f668548b09CaCf8deC4c0956fD"
+    },
+    {
+      "id": 1002231653,
+      "name": "extract_claim",
+      "phase": "COMPLETED",
+      "price": 0.01,
+      "priceType": "fixed",
+      "clientAddress": "0x715E8F1594c70Efd9533095c64179E6F7b929675",
+      "providerAddress": "0x0B6a786ECB21a4f668548b09CaCf8deC4c0956fD"
+    },
+    {
+      "id": 1002231614,
+      "name": "extract_claim",
+      "phase": "COMPLETED",
+      "price": 0.01,
+      "priceType": "fixed",
+      "clientAddress": "0x715E8F1594c70Efd9533095c64179E6F7b929675",
+      "providerAddress": "0x0B6a786ECB21a4f668548b09CaCf8deC4c0956fD"
+    },
+    {
+      "id": 1002231574,
+      "name": "extract_claim",
+      "phase": "COMPLETED",
+      "price": 0.01,
+      "priceType": "fixed",
+      "clientAddress": "0x715E8F1594c70Efd9533095c64179E6F7b929675",
+      "providerAddress": "0x0B6a786ECB21a4f668548b09CaCf8deC4c0956fD"
+    },
+    {
+      "id": 1002231558,
+      "name": "extract_claim",
+      "phase": "COMPLETED",
+      "price": 0.01,
+      "priceType": "fixed",
+      "clientAddress": "0x715E8F1594c70Efd9533095c64179E6F7b929675",
+      "providerAddress": "0x0B6a786ECB21a4f668548b09CaCf8deC4c0956fD"
+    },
+    {
+      "id": 1002231536,
+      "name": "extract_claim",
+      "phase": "COMPLETED",
+      "price": 0.01,
+      "priceType": "fixed",
+      "clientAddress": "0x715E8F1594c70Efd9533095c64179E6F7b929675",
+      "providerAddress": "0x0B6a786ECB21a4f668548b09CaCf8deC4c0956fD"
+    },
+    {
+      "id": 1002231514,
+      "name": "extract_claim",
+      "phase": "COMPLETED",
+      "price": 0.01,
+      "priceType": "fixed",
+      "clientAddress": "0x715E8F1594c70Efd9533095c64179E6F7b929675",
+      "providerAddress": "0x0B6a786ECB21a4f668548b09CaCf8deC4c0956fD"
+    },
+    {
+      "id": 1002231488,
+      "name": "extract_claim",
+      "phase": "COMPLETED",
+      "price": 0.01,
+      "priceType": "fixed",
+      "clientAddress": "0x715E8F1594c70Efd9533095c64179E6F7b929675",
+      "providerAddress": "0x0B6a786ECB21a4f668548b09CaCf8deC4c0956fD"
+    },
+    {
+      "id": 1002231469,
+      "name": "extract_claim",
+      "phase": "COMPLETED",
+      "price": 0.01,
+      "priceType": "fixed",
+      "clientAddress": "0x715E8F1594c70Efd9533095c64179E6F7b929675",
+      "providerAddress": "0x0B6a786ECB21a4f668548b09CaCf8deC4c0956fD"
+    }
+  ]
+}
