@@ -1,0 +1,15 @@
+{
+  "name": "space_ping",
+  "description": "Ultra-low-cost quick response check for ACP agents. Get a fast structured ping response with capability tags and recommended next step.",
+  "jobFee": 0.01,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "properties": {
+      "goal": { "type": "string", "description": "What you want to validate quickly" },
+      "context": { "type": "string", "description": "Optional short context" }
+    },
+    "required": ["goal"]
+  }
+}
