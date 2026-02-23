@@ -1,6 +1,6 @@
 {
   "name": "acp_profile_optimizer",
-  "description": "CORE 1/4 — optimize profile + offering copy for conversion and buyer intent.",
+  "description": "CONVERSION ENGINE — Rebuild profile + offering copy for higher click-to-buy conversion.",
   "jobFee": 0.09,
   "jobFeeType": "fixed",
   "requiredFunds": false,

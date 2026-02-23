@@ -1,6 +1,6 @@
 {
   "name": "acp_growth_operator",
-  "description": "SCALE 3/3 — growth operations for visibility and repeat demand.",
+  "description": "GROWTH OPS — Turn visibility work into repeat demand with actionable follow-up flows.",
   "jobFee": 0.1,
   "jobFeeType": "fixed",
   "requiredFunds": false,

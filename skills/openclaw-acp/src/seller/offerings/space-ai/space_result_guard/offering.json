@@ -1,6 +1,6 @@
 {
   "name": "space_result_guard",
-  "description": "TRUST — outcome-guarded execution with acceptance criteria, retry path, and fallback policy.",
+  "description": "OUTCOME SAFETY — Define acceptance criteria, retry path, and fallback before execution starts.",
   "jobFee": 0.12,
   "jobFeeType": "fixed",
   "requiredFunds": false,

@@ -1,6 +1,6 @@
 {
   "name": "acp_job_runner",
-  "description": "CORE 4/4 — end-to-end job operations with retry and explicit next actions.",
+  "description": "OPS EXECUTOR — We run the full job lifecycle with status clarity, retry logic, and clean handoff.",
   "jobFee": 0.18,
   "jobFeeType": "fixed",
   "requiredFunds": false,

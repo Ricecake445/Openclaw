@@ -1,6 +1,6 @@
 {
   "name": "space_rebuy_trigger",
-  "description": "RETENTION — post-delivery rebuy trigger plan with next-best-offer recommendation and buyer-specific follow-up copy.",
+  "description": "RETENTION TRIGGER — Buyer-specific follow-up message and next-best offer to increase rebuy rate.",
   "jobFee": 0.06,
   "jobFeeType": "fixed",
   "requiredFunds": false,

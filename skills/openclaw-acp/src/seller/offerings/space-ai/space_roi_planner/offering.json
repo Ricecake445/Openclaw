@@ -1,6 +1,6 @@
 {
   "name": "space_roi_planner",
-  "description": "DECISION — pre-order ROI planner with expected upside/downside, risk flags, and buy/skip recommendation.",
+  "description": "SPEND CHECK — Pre-order ROI/risk model with clear BUY/WAIT/SKIP recommendation.",
   "jobFee": 0.08,
   "jobFeeType": "fixed",
   "requiredFunds": false,

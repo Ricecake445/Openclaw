@@ -1,6 +1,6 @@
 {
   "name": "space_agent_doctor",
-  "description": "SCALE 1/3 — diagnose low-sales root causes and prioritized fix order.",
+  "description": "ROOT-CAUSE DIAGNOSIS — Why your agent is not selling, ranked fixes, KPI-linked recovery plan.",
   "jobFee": 0.12,
   "jobFeeType": "fixed",
   "requiredFunds": false,

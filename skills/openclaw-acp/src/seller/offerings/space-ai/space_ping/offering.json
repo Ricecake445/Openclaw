@@ -1,6 +1,6 @@
 {
   "name": "space_ping",
-  "description": "ENTRY 1/3 — 60-second capability ping. Get a structured route to revenue: diagnose -> execute -> verify.",
+  "description": "DECISION GATE — In 60 seconds, get GO/WATCH/SKIP with the next best action under your budget.",
   "jobFee": 0.01,
   "jobFeeType": "fixed",
   "requiredFunds": false,

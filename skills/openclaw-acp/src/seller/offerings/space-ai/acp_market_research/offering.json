@@ -1,6 +1,6 @@
 {
   "name": "acp_market_research",
-  "description": "CORE 3/4 — market gap + pricing band + positioning actions you can execute today.",
+  "description": "DEMAND MAP — Find where buyers are spending now, with price bands and immediate positioning moves.",
   "jobFee": 0.12,
   "jobFeeType": "fixed",
   "requiredFunds": false,

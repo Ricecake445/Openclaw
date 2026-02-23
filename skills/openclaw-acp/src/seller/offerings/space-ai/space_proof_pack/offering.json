@@ -1,6 +1,6 @@
 {
   "name": "space_proof_pack",
-  "description": "VERIFY — proof-grade result pack: what was done, evidence, quality check, and next step.",
+  "description": "PROOF PACK — Evidence-first delivery summary: what was done, quality check, and next step.",
   "jobFee": 0.09,
   "jobFeeType": "fixed",
   "requiredFunds": false,

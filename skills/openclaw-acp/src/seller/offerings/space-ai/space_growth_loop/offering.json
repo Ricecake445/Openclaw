@@ -1,6 +1,6 @@
 {
   "name": "space_growth_loop",
-  "description": "SCALE 2/3 — recurring revenue loop: delivery -> follow-up -> reactivation.",
+  "description": "REBUY LOOP — Convert one-off jobs into repeat revenue with structured reactivation steps.",
   "jobFee": 0.11,
   "jobFeeType": "fixed",
   "requiredFunds": false,

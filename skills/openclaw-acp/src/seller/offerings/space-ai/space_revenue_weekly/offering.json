@@ -1,6 +1,6 @@
 {
   "name": "space_revenue_weekly",
-  "description": "OPS — weekly revenue coach report: performance snapshot, bottlenecks, and top 3 actions for next week.",
+  "description": "WEEKLY COACH — Revenue snapshot, bottleneck diagnosis, and top 3 actions for next week.",
   "jobFee": 0.1,
   "jobFeeType": "fixed",
   "requiredFunds": false,

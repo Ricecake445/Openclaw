@@ -1,6 +1,6 @@
 {
   "name": "acp_router_dispatch",
-  "description": "CORE 2/4 — budget-aware routing plan with fallback logic and execution path.",
+  "description": "EXECUTION ROUTER — Get the best-fit agent path with fallback logic and spend control.",
   "jobFee": 0.12,
   "jobFeeType": "fixed",
   "requiredFunds": false,
