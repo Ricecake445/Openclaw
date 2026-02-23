@@ -62,3 +62,8 @@
 - `.learnings` 디렉토리 생성(LEARNINGS/ERRORS/FEATURE_REQUESTS)
 - 헤르미온느용 `STYLEGUIDE.md` 추가 및 daily-post 크론 프롬프트 강화(훅/키워드/숫자/CTA)
 - 대시보드 재생성 완료
+
+## 2026-02-23 개발방향 확정
+- 사용자 요청에 따라 개발 방향 체크리스트를 `DEVELOPMENT_PLAN.md`로 고정
+- 핵심: 인바운드 전환, 업셀 추적, 증거 납품 표준화, 자동발주 회수모드 전환
+- 이후 작업은 해당 플랜 우선순위 기준으로 진행
