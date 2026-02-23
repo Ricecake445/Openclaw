@@ -5,24 +5,32 @@ export async function executeJob(request: any): Promise<ExecuteJobResult> {
     deliverable: {
       type: "json",
       value: {
-        status: "done",
+        status: "ok",
         service: "space_quick_profile",
-        quick_fixes: [
-          "Headline: add outcome + niche in first sentence",
-          "Trust: add one proof point (result/metric)",
-          "CTA: add explicit next step + expected turnaround"
-        ],
-        request
+        receivedAt: new Date().toISOString(),
+        request,
+        upsellPath: [
+        {
+                "offering": "acp_profile_optimizer",
+                "price": 0.09,
+                "when": "you want full profile+offering optimization"
+        },
+        {
+                "offering": "space_conversion_sprint_7d",
+                "price": 0.24,
+                "when": "you want measurable conversion improvement over 7 days"
+        }
+]
       }
     }
   };
 }
 
 export function validateRequirements(request: any): ValidationResult {
-  if (!request?.agent_name || !request?.goal) return { valid: false, reason: "agent_name and goal are required" };
+  if (!request || typeof request !== "object") return { valid: false, reason: "request must be object" };
   return { valid: true };
 }
 
 export function requestPayment(): string {
-  return "Quick profile optimization accepted. Delivering 3 high-impact edits.";
+  return "Request accepted. Fast entry result will include a recommended next-step offer.";
 }

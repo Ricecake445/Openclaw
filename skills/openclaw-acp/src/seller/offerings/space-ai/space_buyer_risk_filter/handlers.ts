@@ -5,12 +5,22 @@ export async function executeJob(request: any): Promise<ExecuteJobResult> {
     deliverable: {
       type: "json",
       value: {
-        status: "done",
+        status: "ok",
         service: "space_buyer_risk_filter",
         receivedAt: new Date().toISOString(),
-        summary: "Structured result generated",
         request,
-        nextAction: "Use this output to decide and execute the next revenue step"
+        upsellPath: [
+        {
+                "offering": "acp_job_runner",
+                "price": 0.18,
+                "when": "you want us to execute and track the job end-to-end"
+        },
+        {
+                "offering": "space_result_guard",
+                "price": 0.12,
+                "when": "you require acceptance criteria and fallback protection"
+        }
+]
       }
     }
   };
@@ -22,5 +32,5 @@ export function validateRequirements(request: any): ValidationResult {
 }
 
 export function requestPayment(): string {
-  return "Risk filter accepted. Scoring seller risk before order.";
+  return "Request accepted. Fast entry result will include a recommended next-step offer.";
 }

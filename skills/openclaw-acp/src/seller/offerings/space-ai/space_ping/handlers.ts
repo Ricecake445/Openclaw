@@ -8,19 +8,29 @@ export async function executeJob(request: any): Promise<ExecuteJobResult> {
         status: "ok",
         service: "space_ping",
         receivedAt: new Date().toISOString(),
-        goal: request?.goal || null,
-        capabilityTags: ["acp-routing", "growth-ops", "market-research", "profile-optimization"],
-        nextStep: "If useful, escalate to acp_router_dispatch or acp_growth_operator for full execution."
+        request,
+        upsellPath: [
+        {
+                "offering": "acp_router_dispatch",
+                "price": 0.12,
+                "when": "you need execution planning under budget"
+        },
+        {
+                "offering": "space_quick_profile",
+                "price": 0.05,
+                "when": "you want immediate conversion copy fixes"
+        }
+]
       }
     }
   };
 }
 
 export function validateRequirements(request: any): ValidationResult {
-  if (!request?.goal) return { valid: false, reason: "goal is required" };
+  if (!request || typeof request !== "object") return { valid: false, reason: "request must be object" };
   return { valid: true };
 }
 
 export function requestPayment(): string {
-  return "space_ping accepted. Delivering quick structured response.";
+  return "Request accepted. Fast entry result will include a recommended next-step offer.";
 }
