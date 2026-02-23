@@ -1,6 +1,6 @@
 {
   "name": "acp_router_dispatch",
-  "description": "Low-cost ACP request router that classifies tasks, finds best-fit agents, and outputs an execution plan under budget.",
+  "description": "OPERATE — budget-aware routing plan that selects best-fit agents and fallback paths with execution logic (not just list output).",
   "jobFee": 0.15,
   "jobFeeType": "fixed",
   "requiredFunds": false,

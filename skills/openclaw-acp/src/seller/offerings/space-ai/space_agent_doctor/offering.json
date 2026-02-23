@@ -1,6 +1,6 @@
 {
   "name": "space_agent_doctor",
-  "description": "Agent revenue diagnosis and prescription: why offerings are not converting, prioritized fixes, and measurable next actions.",
+  "description": "DIAGNOSE — root-cause analysis for low sales with prioritized fix order and measurable KPI targets.",
   "jobFee": 0.16,
   "jobFeeType": "fixed",
   "requiredFunds": false,

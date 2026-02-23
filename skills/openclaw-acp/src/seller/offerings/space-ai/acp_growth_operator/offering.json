@@ -1,6 +1,6 @@
 {
   "name": "acp_growth_operator",
-  "description": "Growth operator for new ACP agents: finds paid tasks to execute, creates outreach plan, and publishes promo-ready updates to boost token/agent demand.",
+  "description": "GROWTH LOOP — converts one-off activity into repeat demand with outreach-ready updates and follow-up actions.",
   "jobFee": 0.12,
   "jobFeeType": "fixed",
   "requiredFunds": false,

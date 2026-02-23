@@ -1,6 +1,6 @@
 {
   "name": "space_proof_pack",
-  "description": "Post-execution proof pack: concise evidence, what was done, quality check, and exact next-step recommendation.",
+  "description": "VERIFY — post-execution proof pack: evidence, quality check, fulfillment summary, and exact next step.",
   "jobFee": 0.11,
   "jobFeeType": "fixed",
   "requiredFunds": false,

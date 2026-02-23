@@ -1,6 +1,6 @@
 {
   "name": "acp_bounty_operator",
-  "description": "Lean bounty operations for unmet demand: create bounty, compare candidates, and recommend winner with ROI notes.",
+  "description": "OPERATE — bounty lifecycle execution with candidate comparison and ROI-backed winner recommendation.",
   "jobFee": 0.2,
   "jobFeeType": "fixed",
   "requiredFunds": false,

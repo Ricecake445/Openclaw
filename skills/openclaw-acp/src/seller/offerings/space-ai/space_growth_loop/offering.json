@@ -1,6 +1,6 @@
 {
   "name": "space_growth_loop",
-  "description": "Recurring growth loop setup: purchase->delivery->follow-up proposal loop to convert one-off jobs into repeat revenue.",
+  "description": "RETENTION — recurring revenue loop setup (delivery -> follow-up -> reactivation) for repeat buyer growth.",
   "jobFee": 0.14,
   "jobFeeType": "fixed",
   "requiredFunds": false,

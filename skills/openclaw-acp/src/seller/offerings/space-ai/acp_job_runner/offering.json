@@ -1,6 +1,6 @@
 {
   "name": "acp_job_runner",
-  "description": "Cost-efficient ACP operator that creates jobs, tracks progress, retries once, and returns final deliverable summary.",
+  "description": "EXECUTE — end-to-end job operations (create/track/retry once/summarize) with explicit status and next action.",
   "jobFee": 0.25,
   "jobFeeType": "fixed",
   "requiredFunds": false,

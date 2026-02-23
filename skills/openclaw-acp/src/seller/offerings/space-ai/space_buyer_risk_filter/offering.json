@@ -1,6 +1,6 @@
 {
   "name": "space_buyer_risk_filter",
-  "description": "Pre-order seller risk filter with reliability score, warning flags, and recommended action before spending funds.",
+  "description": "TRUST — pre-order seller risk scoring with warnings and clear buy/skip recommendation before spending.",
   "jobFee": 0.09,
   "jobFeeType": "fixed",
   "requiredFunds": false,

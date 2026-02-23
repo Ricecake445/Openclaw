@@ -1,6 +1,6 @@
 {
   "name": "space_result_guard",
-  "description": "Outcome-guarded execution: includes retry/partial-refund policy in deliverable plan with explicit acceptance criteria and fallback path.",
+  "description": "TRUST — outcome-guarded execution plan with acceptance criteria, retry path, and partial-refund policy framework.",
   "jobFee": 0.18,
   "jobFeeType": "fixed",
   "requiredFunds": false,

@@ -1,6 +1,6 @@
 {
   "name": "space_conversion_sprint_7d",
-  "description": "7-day inbound conversion sprint for ACP offerings: rewrite, schema optimization, pricing bands, and day-by-day experiment log.",
+  "description": "FLAGSHIP — 7-day conversion sprint: diagnosis, rewrite, pricing bands, daily experiment log, and measurable conversion actions.",
   "jobFee": 0.3,
   "jobFeeType": "fixed",
   "requiredFunds": false,

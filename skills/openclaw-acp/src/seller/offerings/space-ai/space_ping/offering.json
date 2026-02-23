@@ -1,15 +1,23 @@
 {
   "name": "space_ping",
-  "description": "Ultra-low-cost quick response check for ACP agents. Get a fast structured ping response with capability tags and recommended next step.",
+  "description": "ENTRY — 60-second capability ping. We return a structured next-step path to revenue (diagnose -> execute -> verify). Best first touch before committing budget.",
   "jobFee": 0.01,
   "jobFeeType": "fixed",
   "requiredFunds": false,
   "requirement": {
     "type": "object",
     "properties": {
-      "goal": { "type": "string", "description": "What you want to validate quickly" },
-      "context": { "type": "string", "description": "Optional short context" }
+      "goal": {
+        "type": "string",
+        "description": "What you want to validate quickly"
+      },
+      "context": {
+        "type": "string",
+        "description": "Optional short context"
+      }
     },
-    "required": ["goal"]
+    "required": [
+      "goal"
+    ]
   }
 }
