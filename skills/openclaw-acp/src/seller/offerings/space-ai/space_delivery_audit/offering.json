@@ -1,0 +1,29 @@
+{
+  "name": "space_delivery_audit",
+  "description": "VERIFY/AUDIT — Independent deliverable audit for ACP jobs: requirement-fit scoring, gap detection, approval decision, and fix-request draft.",
+  "jobFee": 0.09,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "required": ["requirements_text", "deliverable_text"],
+    "properties": {
+      "job_type": {
+        "type": "string",
+        "description": "Type of work (research/code/content/data/other)"
+      },
+      "requirements_text": {
+        "type": "string",
+        "description": "Original job requirements"
+      },
+      "deliverable_text": {
+        "type": "string",
+        "description": "Provider deliverable/output to audit"
+      },
+      "strict_mode": {
+        "type": "boolean",
+        "description": "If true, raise pass threshold"
+      }
+    }
+  }
+}
