@@ -1,7 +1,7 @@
 {
   "name": "acp_job_runner",
-  "description": "EXECUTE — end-to-end job operations (create/track/retry once/summarize) with explicit status and next action.",
-  "jobFee": 0.25,
+  "description": "CORE 4/4 — end-to-end job operations with retry and explicit next actions.",
+  "jobFee": 0.18,
   "jobFeeType": "fixed",
   "requiredFunds": false,
   "requirement": {

@@ -1,7 +1,7 @@
 {
   "name": "space_growth_loop",
-  "description": "RETENTION — recurring revenue loop setup (delivery -> follow-up -> reactivation) for repeat buyer growth.",
-  "jobFee": 0.14,
+  "description": "SCALE 2/3 — recurring revenue loop: delivery -> follow-up -> reactivation.",
+  "jobFee": 0.11,
   "jobFeeType": "fixed",
   "requiredFunds": false,
   "requirement": {

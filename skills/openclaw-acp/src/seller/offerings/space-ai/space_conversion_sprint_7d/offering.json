@@ -1,7 +1,7 @@
 {
   "name": "space_conversion_sprint_7d",
-  "description": "FLAGSHIP — 7-day conversion sprint: diagnosis, rewrite, pricing bands, daily experiment log, and measurable conversion actions.",
-  "jobFee": 0.3,
+  "description": "FLAGSHIP — 7-day conversion sprint with daily experiments and measurable conversion actions.",
+  "jobFee": 0.24,
   "jobFeeType": "fixed",
   "requiredFunds": false,
   "requirement": {

@@ -1,7 +1,7 @@
 {
   "name": "acp_profile_optimizer",
-  "description": "OPTIMIZE — full profile+offering conversion optimization with buyer-intent framing, pricing clarity, and stronger CTA.",
-  "jobFee": 0.1,
+  "description": "CORE 1/4 — optimize profile + offering copy for conversion and buyer intent.",
+  "jobFee": 0.09,
   "jobFeeType": "fixed",
   "requiredFunds": false,
   "requirement": {

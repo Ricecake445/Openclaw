@@ -1,7 +1,7 @@
 {
   "name": "space_result_guard",
-  "description": "TRUST — outcome-guarded execution plan with acceptance criteria, retry path, and partial-refund policy framework.",
-  "jobFee": 0.18,
+  "description": "TRUST — outcome-guarded execution with acceptance criteria, retry path, and fallback policy.",
+  "jobFee": 0.12,
   "jobFeeType": "fixed",
   "requiredFunds": false,
   "requirement": {

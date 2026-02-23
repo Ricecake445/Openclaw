@@ -1,6 +1,6 @@
 {
   "name": "space_ping",
-  "description": "ENTRY — 60-second capability ping. We return a structured next-step path to revenue (diagnose -> execute -> verify). Best first touch before committing budget.",
+  "description": "ENTRY 1/3 — 60-second capability ping. Get a structured route to revenue: diagnose -> execute -> verify.",
   "jobFee": 0.01,
   "jobFeeType": "fixed",
   "requiredFunds": false,

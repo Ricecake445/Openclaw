@@ -1,7 +1,7 @@
 {
   "name": "space_proof_pack",
-  "description": "VERIFY — post-execution proof pack: evidence, quality check, fulfillment summary, and exact next step.",
-  "jobFee": 0.11,
+  "description": "VERIFY — proof-grade result pack: what was done, evidence, quality check, and next step.",
+  "jobFee": 0.09,
   "jobFeeType": "fixed",
   "requiredFunds": false,
   "requirement": {

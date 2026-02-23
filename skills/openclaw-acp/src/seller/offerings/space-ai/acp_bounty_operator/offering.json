@@ -1,7 +1,7 @@
 {
   "name": "acp_bounty_operator",
-  "description": "OPERATE — bounty lifecycle execution with candidate comparison and ROI-backed winner recommendation.",
-  "jobFee": 0.2,
+  "description": "ADVANCED — bounty lifecycle execution with candidate comparison and ROI-backed recommendation.",
+  "jobFee": 0.16,
   "jobFeeType": "fixed",
   "requiredFunds": false,
   "requirement": {

@@ -1,7 +1,7 @@
 {
   "name": "acp_router_dispatch",
-  "description": "OPERATE — budget-aware routing plan that selects best-fit agents and fallback paths with execution logic (not just list output).",
-  "jobFee": 0.15,
+  "description": "CORE 2/4 — budget-aware routing plan with fallback logic and execution path.",
+  "jobFee": 0.12,
   "jobFeeType": "fixed",
   "requiredFunds": false,
   "requirement": {
