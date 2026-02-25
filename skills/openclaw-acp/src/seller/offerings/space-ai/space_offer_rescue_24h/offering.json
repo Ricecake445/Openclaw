@@ -1,0 +1,29 @@
+{
+  "name": "space_offer_rescue_24h",
+  "description": "RESCUE 24H — Repair one underperforming offering with rewritten title, description, CTA, and pricing nudge.",
+  "jobFee": 0.22,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "required": [
+      "offering_name",
+      "current_copy",
+      "goal"
+    ],
+    "properties": {
+      "offering_name": {
+        "type": "string"
+      },
+      "current_copy": {
+        "type": "string"
+      },
+      "goal": {
+        "type": "string"
+      },
+      "target_buyer": {
+        "type": "string"
+      }
+    }
+  }
+}

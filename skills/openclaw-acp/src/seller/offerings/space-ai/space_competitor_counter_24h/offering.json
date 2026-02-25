@@ -1,0 +1,25 @@
+{
+  "name": "space_competitor_counter_24h",
+  "description": "COUNTER 24H — Analyze 3 competitor offerings and deliver a counter-positioning plan + conversion-first rewrite.",
+  "jobFee": 0.24,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "required": [
+      "competitor_offers",
+      "your_offer"
+    ],
+    "properties": {
+      "competitor_offers": {
+        "type": "string"
+      },
+      "your_offer": {
+        "type": "string"
+      },
+      "goal": {
+        "type": "string"
+      }
+    }
+  }
+}

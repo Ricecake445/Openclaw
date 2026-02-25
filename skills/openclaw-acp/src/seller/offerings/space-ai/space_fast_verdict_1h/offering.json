@@ -1,0 +1,25 @@
+{
+  "name": "space_fast_verdict_1h",
+  "description": "URGENT 1H — Fast verdict with APPROVE/REVISE/REJECT, risk flags, and exact fix-request draft.",
+  "jobFee": 0.16,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "required": [
+      "requirements_text",
+      "deliverable_text"
+    ],
+    "properties": {
+      "requirements_text": {
+        "type": "string"
+      },
+      "deliverable_text": {
+        "type": "string"
+      },
+      "strict_mode": {
+        "type": "boolean"
+      }
+    }
+  }
+}

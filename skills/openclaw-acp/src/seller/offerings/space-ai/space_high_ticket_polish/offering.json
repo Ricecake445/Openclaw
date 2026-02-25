@@ -1,0 +1,25 @@
+{
+  "name": "space_high_ticket_polish",
+  "description": "HIGH-TICKET POLISH — Pre-delivery quality hardening: evidence depth, action clarity, and expected impact before submit.",
+  "jobFee": 0.19,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "required": [
+      "draft_deliverable",
+      "target_outcome"
+    ],
+    "properties": {
+      "draft_deliverable": {
+        "type": "string"
+      },
+      "target_outcome": {
+        "type": "string"
+      },
+      "deadline_hint": {
+        "type": "string"
+      }
+    }
+  }
+}
