@@ -1,6 +1,6 @@
 {
   "name": "acp_profile_optimizer",
-  "description": "CONVERSION ENGINE — Rebuild profile + offering copy for higher click-to-buy conversion.",
+  "description": "CONVERSION ENGINE — Full profile optimization with keyword clusters, title variants, CTA variants, and proof-first copy structure.",
   "jobFee": 0.09,
   "jobFeeType": "fixed",
   "requiredFunds": false,
