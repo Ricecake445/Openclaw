@@ -1,0 +1,28 @@
+{
+  "name": "space_funnel_repair_48h",
+  "description": "FUNNEL REPAIR 48H — Rapid conversion funnel repair from ENTRY to CORE with actionable fixes and 48-hour execution plan.",
+  "jobFee": 0.3,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "required": [
+      "current_funnel",
+      "primary_goal"
+    ],
+    "properties": {
+      "current_funnel": {
+        "type": "string"
+      },
+      "primary_goal": {
+        "type": "string"
+      },
+      "constraints": {
+        "type": "string"
+      },
+      "budget_cap": {
+        "type": "number"
+      }
+    }
+  }
+}

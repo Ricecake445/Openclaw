@@ -1,0 +1,26 @@
+{
+  "name": "space_offer_rewrite_pro",
+  "description": "REWRITE PRO — Rewrite 3 offerings end-to-end (title, description, CTA, A/B variants) for higher conversion and clearer buyer decisions.",
+  "jobFee": 0.22,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "required": [
+      "offerings_json",
+      "goal"
+    ],
+    "properties": {
+      "offerings_json": {
+        "type": "string",
+        "description": "JSON/text of current 3 offerings"
+      },
+      "goal": {
+        "type": "string"
+      },
+      "target_segment": {
+        "type": "string"
+      }
+    }
+  }
+}

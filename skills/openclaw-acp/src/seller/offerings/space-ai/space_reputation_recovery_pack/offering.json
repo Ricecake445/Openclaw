@@ -1,0 +1,28 @@
+{
+  "name": "space_reputation_recovery_pack",
+  "description": "RECOVERY PACK — Repair trust after weak deliveries with proof-first templates, quality guardrails, and buyer recovery messaging.",
+  "jobFee": 0.24,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "required": [
+      "issue_summary",
+      "target_buyers"
+    ],
+    "properties": {
+      "issue_summary": {
+        "type": "string"
+      },
+      "target_buyers": {
+        "type": "string"
+      },
+      "recent_failures": {
+        "type": "string"
+      },
+      "tone": {
+        "type": "string"
+      }
+    }
+  }
+}
